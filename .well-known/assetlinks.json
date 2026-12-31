@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.axma05.twa",
+        "sha256_cert_fingerprints": ["C0:29:42:2B:00:97:26:D3:0F:C3:76:0B:E3:34:67:5A:E9:88:1E:A8:71:BD:7E:67:76:4A:7F:48:88:4B:6F:6E"]
+      }
+    }]
